@@ -1,0 +1,12 @@
+,value
+orders,20000.0
+customers,3968.0
+restaurants,250.0
+gross_order_value,11980128.95
+net_revenue,13114220.19
+average_order_value,599.0064474999999
+average_delivery_fee,56.70456199999999
+average_delivery_time_min,39.770295000000004
+average_rating,3.884
+cancellation_rate_pct,0.015
+average_distance_km,4.524483
